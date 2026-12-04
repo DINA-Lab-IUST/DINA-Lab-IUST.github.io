@@ -203,18 +203,6 @@
     "focus": ["Software", "Edge Computing", "Distributed Systems"]
   },
   {
-    "name": "Fatemeh Kerdegari",
-    "role": "Researcher",
-    "cardFooter": "Researcher",
-    "leadership": "member",
-    "github": "fatemehkerdegari80-ux",
-    "linkedin": "https://www.linkedin.com/in/fateme-k-54a5182aa/",
-    "photo": "assets/fatemehkerdegari.png",
-    "bio": "Add a short research bio here.",
-    "degree": "bsc",
-    "focus": ["LLM", "FedLLM", "Distributed Systems"]
-  },
-  {
     "name": "Yekta Sharifpour",
     "role": "Researcher",
     "cardFooter": "Researcher",
