@@ -161,6 +161,18 @@
     "leadership": "member",
     "github": "Atefehmosafer",
     "linkedin": "https://www.linkedin.com/in/atefehmosafer",
+    "photo": "assets/mohsen-sarabi.jpg",
+    "bio": "Add a short research bio here.",
+    "degree": "msc",
+    "focus": ["Software"]
+  },
+  {
+    "name": "Mohsen Sarabi",
+    "role": "Researcher",
+    "cardFooter": "Researcher",
+    "leadership": "member",
+    "github": "Mhsarabi",
+    "linkedin": "https://linkedin.com/in/mohsen-sarabi",
     "photo": "assets/IMG_0424.jpg",
     "bio": "Add a short research bio here.",
     "degree": "msc",
