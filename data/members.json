@@ -155,6 +155,18 @@
     "focus": ["Software", "LLM", "Distributed Systems"]
   },
   {
+    "name": "Atefeh Mosafer",
+    "role": "Researcher",
+    "cardFooter": "Researcher",
+    "leadership": "member",
+    "github": "Atefehmosafer",
+    "linkedin": "https://www.linkedin.com/in/atefehmosafer",
+    "photo": "assets/IMG_0424.HEIC",
+    "bio": "Add a short research bio here.",
+    "degree": "msc",
+    "focus": ["Software"]
+  },
+  {
     "name": "Mobina Hoshiaripour",
     "role": "Researcher",
     "cardFooter": "Researcher",
